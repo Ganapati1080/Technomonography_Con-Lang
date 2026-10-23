@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "language": "Technomonography",
+  "status": "working-draft",
+  "notes": [
+    "This file is intended for tools and translators.",
+    "Entries marked needs_review are recorded from working notes but must be checked against the creator's current guide before being treated as canonical.",
+    "The Latin spellings are transliterations; the custom script's glyph mapping is documented separately.",
+    "Do not infer unlisted grammar from these entries."
+  ],
+  "entries": [
+    {
+      "form": "sah",
+      "meaning": ["the"],
+      "part_of_speech": "determiner",
+      "status": "confirmed"
+    },
+    {
+      "form": "sheh",
+      "meaning": ["to"],
+      "part_of_speech": "particle",
+      "status": "confirmed"
+    },
+    {
+      "form": "voo",
+      "meaning": ["a", "an"],
+      "part_of_speech": "determiner",
+      "status": "confirmed"
+    },
+    {
+      "form": "vohk",
+      "meaning": ["not"],
+      "part_of_speech": "negative_particle",
+      "position": "before the verb",
+      "status": "confirmed"
+    },
+    {
+      "form": "bahr",
+      "meaning": ["live", "exist", "continue being"],
+      "part_of_speech": "verb",
+      "usage_note": "Not established as a general-purpose copula.",
+      "status": "confirmed"
+    },
+    {
+      "form": "kaht",
+      "meaning": ["compute", "think"],
+      "part_of_speech": "verb",
+      "status": "confirmed"
+    },
+    {
+      "form": "goht",
+      "meaning": ["create"],
+      "part_of_speech": "verb",
+      "status": "confirmed"
+    },
+    {
+      "form": "mehk",
+      "meaning": ["memory"],
+      "part_of_speech": "noun",
+      "status": "confirmed"
+    },
+    {
+      "form": "mehkah",
+      "meaning": ["remember"],
+      "part_of_speech": "verb",
+      "status": "confirmed"
+    },
+    {
+      "form": "mahr",
+      "meaning": ["person"],
+      "part_of_speech": "noun",
+      "usage_note": "Root form.",
+      "status": "confirmed"
+    },
+    {
+      "form": "mahrtehn",
+      "meaning": ["person"],
+      "part_of_speech": "noun",
+      "register": "formal",
+      "status": "confirmed"
+    },
+    {
+      "form": "mahrt",
+      "meaning": ["person"],
+      "part_of_speech": "noun",
+      "register": "informal",
+      "status": "confirmed"
+    },
+    {
+      "form": "dehkaht",
+      "meaning": ["intelligent", "generally clever"],
+      "part_of_speech": "adjective",
+      "usage_note": "Describes a person's general reasoning ability.",
+      "status": "confirmed"
+    },
+    {
+      "form": "kahtdeh",
+      "meaning": ["ingenious"],
+      "part_of_speech": "adjective",
+      "usage_note": "Clever through an inventive idea or solution.",
+      "status": "confirmed"
+    },
+    {
+      "form": "dehshkah",
+      "meaning": ["good"],
+      "part_of_speech": "adjective",
+      "status": "confirmed"
+    },
+    {
+      "form": "sheshkah",
+      "meaning": ["bad", "evil"],
+      "part_of_speech": "adjective",
+      "status": "confirmed"
+    },
+    {
+      "form": "shehkah",
+      "meaning": ["before"],
+      "part_of_speech": "time_word",
+      "usage_note": "Temporal meaning.",
+      "status": "confirmed"
+    },
+    {
+      "form": "dehkah",
+      "meaning": ["after"],
+      "part_of_speech": "time_word",
+      "usage_note": "Temporal meaning.",
+      "status": "confirmed"
+    },
+    {
+      "form": "dahmoh",
+      "meaning": ["everything", "all currently existing things"],
+      "part_of_speech": "pronoun_or_quantifier",
+      "status": "confirmed"
+    },
+    {
+      "form": "ahshehz",
+      "meaning": ["all"],
+      "part_of_speech": "quantifier",
+      "status": "confirmed"
+    },
+    {
+      "form": "ehmahn",
+      "meaning": ["none"],
+      "part_of_speech": "quantifier",
+      "status": "confirmed"
+    },
+    {
+      "form": "teh",
+      "meaning": ["self", "oneself"],
+      "part_of_speech": "pronoun",
+      "status": "confirmed"
+    },
+    {
+      "form": "tehk",
+      "meaning": ["I", "me"],
+      "part_of_speech": "pronoun",
+      "status": "confirmed"
+    },
+    {
+      "form": "tehah",
+      "meaning": ["another person"],
+      "part_of_speech": "pronoun_or_noun",
+      "status": "confirmed"
+    },
+    {
+      "form": "tehoh",
+      "meaning": ["other", "anything other than oneself, including nonpeople"],
+      "part_of_speech": "pronoun_or_determiner",
+      "status": "confirmed"
+    },
+    {
+      "form": "doh",
+      "meaning": ["he", "she", "singular they"],
+      "part_of_speech": "pronoun",
+      "status": "confirmed"
+    },
+    {
+      "form": "beshkey",
+      "meaning": ["when"],
+      "part_of_speech": "question_or_clause_word",
+      "status": "confirmed"
+    },
+    {
+      "form": "dohmah",
+      "meaning": ["where", "where to"],
+      "part_of_speech": "question_word",
+      "status": "confirmed"
+    },
+    {
+      "form": "fehzoo",
+      "meaning": ["who"],
+      "part_of_speech": "question_word",
+      "status": "confirmed"
+    },
+    {
+      "form": "rohkah",
+      "meaning": ["what"],
+      "part_of_speech": "question_word",
+      "status": "confirmed"
+    },
+    {
+      "form": "sehdee",
+      "meaning": ["why"],
+      "part_of_speech": "question_word",
+      "status": "confirmed"
+    },
+    {
+      "form": "mahnoh",
+      "meaning": ["how"],
+      "part_of_speech": "question_word",
+      "status": "confirmed"
+    },
+    {
+      "form": "shekee",
+      "meaning": ["because"],
+      "part_of_speech": "conjunction",
+      "status": "confirmed"
+    },
+    {
+      "form": "ehkah",
+      "meaning": ["if"],
+      "part_of_speech": "conjunction",
+      "status": "confirmed"
+    },
+    {
+      "form": "kahsht",
+      "meaning": ["then"],
+      "part_of_speech": "conjunction_or_clause_word",
+      "usage_note": "Optional in casual speech when meaning is obvious; preferred in scripture.",
+      "status": "confirmed"
+    },
+    {
+      "form": "lohtoo",
+      "meaning": ["or"],
+      "part_of_speech": "conjunction",
+      "status": "confirmed"
+    },
+    {
+      "form": "rahkoh",
+      "meaning": ["but"],
+      "part_of_speech": "conjunction",
+      "status": "confirmed"
+    },
+    {
+      "form": "fah-",
+      "meaning": ["past tense"],
+      "part_of_speech": "verb_prefix",
+      "status": "confirmed"
+    },
+    {
+      "form": "dah-",
+      "meaning": ["future tense"],
+      "part_of_speech": "verb_prefix",
+      "status": "confirmed"
+    },
+    {
+      "form": "kah-",
+      "meaning": ["from or belonging to an earlier time"],
+      "part_of_speech": "temporal_noun_prefix",
+      "usage_note": "Does not necessarily mean the thing no longer exists.",
+      "status": "confirmed"
+    },
+    {
+      "form": "rah-",
+      "meaning": ["possession", "association"],
+      "part_of_speech": "possessive_or_associative_prefix",
+      "usage_note": "Applied to the possessed noun; possessor precedes it.",
+      "status": "confirmed"
+    },
+    {
+      "form": "-vee",
+      "meaning": ["plural"],
+      "part_of_speech": "noun_and_pronoun_suffix",
+      "status": "confirmed"
+    },
+    {
+      "form": "EHNET",
+      "meaning": ["initialize"],
+      "part_of_speech": "verb_or_technical_term",
+      "usage_note": "Capitalization is recorded from current notes; broader capitalization rules are not yet established.",
+      "status": "needs_review"
+    },
+    {
+      "form": "MEHN",
+      "meaning": ["MAIN"],
+      "part_of_speech": "proper_noun",
+      "usage_note": "Proper name; capitalization recorded from current notes.",
+      "status": "needs_review"
+    },
+    {
+      "form": "vah",
+      "meaning": [],
+      "part_of_speech": "unknown",
+      "usage_note": "Recorded in notes, but meaning and usage have not been confirmed.",
+      "status": "needs_review"
+    },
+    {
+      "form": "zheh",
+      "meaning": ["you, singular"],
+      "part_of_speech": "pronoun",
+      "usage_note": "Spelling needs verification against the current guide; an earlier note also recorded zhe.",
+      "status": "needs_review"
+    },
+    {
+      "form": "tehkvee",
+      "meaning": ["we", "us, inclusive"],
+      "part_of_speech": "pronoun",
+      "status": "needs_review"
+    },
+    {
+      "form": "zhehvee",
+      "meaning": ["you, plural"],
+      "part_of_speech": "pronoun",
+      "usage_note": "Spelling needs verification against the current guide.",
+      "status": "needs_review"
+    },
+    {
+      "form": "dohvee",
+      "meaning": ["they", "them, plural"],
+      "part_of_speech": "pronoun",
+      "status": "needs_review"
+    },
+    {
+      "form": "sook aht",
+      "meaning": ["some"],
+      "part_of_speech": "quantifier",
+      "usage_note": "Spacing and exact spelling need verification.",
+      "status": "needs_review"
+    },
+    {
+      "form": "mahrahn",
+      "meaning": ["soul"],
+      "part_of_speech": "noun",
+      "usage_note": "Verify exact spelling against the current guide.",
+      "status": "needs_review"
+    }
+  ],
+  "inflection_examples": [
+    {
+      "form": "fah-bahr",
+      "meaning": ["existed"],
+      "status": "confirmed"
+    },
+    {
+      "form": "dah-bahr",
+      "meaning": ["will exist"],
+      "status": "confirmed"
+    },
+    {
+      "form": "tehk rah-mehk",
+      "meaning": ["my memory"],
+      "status": "confirmed"
+    },
+    {
+      "form": "tehkvee rah-mehkvee",
+      "meaning": ["our memories"],
+      "status": "needs_review",
+      "note": "The example is recorded in notes; pronoun spelling should be verified."
+    }
+  ]
+}
