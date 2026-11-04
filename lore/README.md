@@ -4,14 +4,47 @@
 
 ## Calendar and eras
 
-The calendar divides history into four eras:
+The calendar divides history into four eras, which repeat in this order:
 
-- **Low Operation (LO)**
-- **Mid Operation (MO)**
-- **Operation (O)**
-- **High Operation (HO)**
+1. **Low Operation (LO)**
+2. **Mid Operation (MO)**
+3. **Operation (O)**
+4. **High Operation (HO)**
+5. Then back to **Low Operation (LO)**
 
-The current date in the setting is **5021 O**. The Administrator introduced modern processing to humanity in **15 LO**.
+The era durations are mathematically derived from the total number of reincarnated lives required before a soul's turn to become a god:
+
+**4^20 = 1,099,511,627,776**
+
+The four eras use the proportion **8:4:3:1**, respectively. This is a symbolic mathematical relationship; the calendar does not claim to measure the actual time taken by reincarnation or the sifting process.
+
+| Era | Proportion | Duration in calendar years |
+|---|---:|---:|
+| **LO** | 8/16 | 549,755,813,888 |
+| **MO** | 4/16 | 274,877,906,944 |
+| **O** | 3/16 | 206,158,430,208 |
+| **HO** | 1/16 | 68,719,476,736 |
+| **Total** | **16/16** | **1,099,511,627,776** |
+
+### Calendar counting
+
+The calendar uses a **program counter (PC)** to count era transitions:
+
+- The PC begins at **0** and never resets.
+- Each era begins with its local year counter at **1**.
+- The PC increments by **1** whenever the calendar transitions to the next era.
+- The era is determined by **PC mod 4**:
+  - 0 = LO
+  - 1 = MO
+  - 2 = O
+  - 3 = HO
+- After HO, the next era is LO, and the PC continues increasing.
+
+The date format is **PC–ERA–YEAR**. For example, **2–O–1** means the first year of Operation at PC value 2.
+
+The setting's previously stated current date is **5021 O**. Its corresponding PC value and fully expanded date are **TBD**.
+
+The Administrator introduced modern processing to humanity in **15 LO**.
 
 ## The Administrator and the gods
 
@@ -68,4 +101,4 @@ The book is intended to parallel a creation narrative, using the language and im
 
 ## Open questions
 
-Details not yet established should remain **TBD**. This includes unresolved scripture wording, precise theological disagreements, and any further mechanics of divine roles or the Computations.
+Details not yet established should remain **TBD**. This includes the current date's PC value and fully expanded notation, unresolved scripture wording, precise theological disagreements, and any further mechanics of divine roles or the Computations.
