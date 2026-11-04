@@ -4,19 +4,21 @@
 
 ## Calendar and eras
 
-The calendar divides history into four eras, which repeat in this order:
+The calendar follows a repeating six-phase cycle, rising from Low Operation to High Operation and then descending:
 
 1. **Low Operation (LO)**
-2. **Mid Operation (MO)**
-3. **Operation (O)**
+2. **Operation (O)**
+3. **Mid Operation (MO)**
 4. **High Operation (HO)**
-5. Then back to **Low Operation (LO)**
+5. **Mid Operation (MO)**
+6. **Operation (O)**
+7. Then back to **Low Operation (LO)**
 
 The era durations are mathematically derived from the total number of reincarnated lives required before a soul's turn to become a god:
 
 **4^20 = 1,099,511,627,776**
 
-The four eras use the proportion **8:4:3:1**, respectively. This is a symbolic mathematical relationship; the calendar does not claim to measure the actual time taken by reincarnation or the sifting process.
+The four named eras use the proportion **8:4:3:1**, respectively. This is a symbolic mathematical relationship; the calendar does not claim to measure the actual time taken by reincarnation or the sifting process. Whenever an era appears in the six-phase cycle, that phase has the duration assigned to that era.
 
 | Era | Proportion | Duration in calendar years |
 |---|---:|---:|
@@ -24,25 +26,27 @@ The four eras use the proportion **8:4:3:1**, respectively. This is a symbolic m
 | **MO** | 4/16 | 274,877,906,944 |
 | **O** | 3/16 | 206,158,430,208 |
 | **HO** | 1/16 | 68,719,476,736 |
-| **Total** | **16/16** | **1,099,511,627,776** |
+| **Total of the four era values** | **16/16** | **1,099,511,627,776** |
 
 ### Calendar counting
 
-The calendar uses a **program counter (PC)** to count era transitions:
+The calendar uses a **program counter (PC)** to count phase transitions:
 
 - The PC begins at **0** and never resets.
-- Each era begins with its local year counter at **1**.
-- The PC increments by **1** whenever the calendar transitions to the next era.
-- The era is determined by **PC mod 4**:
+- Each phase begins with its local year counter at **1**, including when the cycle returns to an era that appeared earlier.
+- The PC increments by **1** whenever the calendar transitions to the next phase.
+- The phase is determined by **PC mod 6**:
   - 0 = LO
-  - 1 = MO
-  - 2 = O
+  - 1 = O
+  - 2 = MO
   - 3 = HO
-- After HO, the next era is LO, and the PC continues increasing.
+  - 4 = MO
+  - 5 = O
+- After phase 5 (O), the next phase is LO, and the PC continues increasing.
 
-The date format is **PC–ERA–YEAR**. For example, **2–O–1** means the first year of Operation at PC value 2.
+The date format is **PC–ERA–YEAR**. For example, **1–O–1** means the first year of the first Operation phase, at PC value 1.
 
-The setting's previously stated current date is **5021 O**. Its corresponding PC value and fully expanded date are **TBD**.
+The setting's previously stated current date is **5021 O**. Its corresponding PC value and fully expanded date are **TBD**, including which occurrence of Operation it refers to.
 
 The Administrator introduced modern processing to humanity in **15 LO**.
 
@@ -101,4 +105,4 @@ The book is intended to parallel a creation narrative, using the language and im
 
 ## Open questions
 
-Details not yet established should remain **TBD**. This includes the current date's PC value and fully expanded notation, unresolved scripture wording, precise theological disagreements, and any further mechanics of divine roles or the Computations.
+Details not yet established should remain **TBD**. This includes the current date's PC value and fully expanded notation, which occurrence of Operation the date refers to, unresolved scripture wording, precise theological disagreements, and any further mechanics of divine roles or the Computations.
