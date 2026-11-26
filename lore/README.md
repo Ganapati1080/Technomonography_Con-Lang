@@ -103,6 +103,96 @@ The planned creation scripture is called the **Book of Initialization**. Its ope
 
 The book is intended to parallel a creation narrative, using the language and imagery of initialization and processing.
 
+## The planetary system and its inhabited worlds
+
+The setting takes place in a single star system. Its civilization has developed interplanetary travel and maintains settlements beyond its homeworld, but **interstellar colonization has not taken place**.
+
+The intended scale is a small number of inhabited planets: Ahrloo and Oovbahg are the two worlds developed in detail so far, with roughly three to five colonized planets envisioned in total. The final number and the identities of any additional colonies remain open.
+
+### Ahrloo
+
+**Ahrloo** is the homeworld and original centre of the civilization. It is the larger of the two worlds in the Ahrloo–Oovbahg pair, with a radius approximately 2,000 kilometres greater than Oovbahg's. Exact planetary radii have not yet been established.
+
+Ahrloo is naturally habitable rather than a barren or hostile world. It has a breathable atmosphere, abundant water, fertile land, varied ecosystems, and a generally livable range of environments. Its natural habitability does not make its society a utopia: corporate influence, inequality, political corruption, and technological dependency can still shape life there.
+
+Ahrloo is the cultural, political, and historical centre of the civilization. Dense, highly advanced cities coexist with countryside, forests, oceans, and smaller settlements.
+
+### Oovbahg
+
+**Oovbahg** is Ahrloo's planetary companion and an independently habitable world. Its proximity to Ahrloo makes it a comparatively accessible place for colonization.
+
+Oovbahg has lower surface gravity than Ahrloo, making launches from its surface easier in broad terms. Its precise mass, density, and gravity remain to be determined.
+
+Oovbahg's major civilizational role is as an interplanetary refuelling and logistics hub. It has scattered cities, spaceports, refuelling facilities, and industrial settlements. Its water and accessible mineral resources can support local production and processing for the transport network.
+
+Oovbahg is not simply a copy of Ahrloo: its settlements, economy, and infrastructure are strongly shaped by its role in interplanetary transport and industry.
+
+### The Ahrloo–Oovbahg pair
+
+Ahrloo and Oovbahg form a **binary planetary pair**, orbiting their shared centre of mass while that centre of mass travels around the system's star.
+
+Ahrloo is the larger member. From Oovbahg, Ahrloo appears roughly twice the angular diameter of Earth's Moon at the closest part of the pair's orbit. The apparent diameter at closest approach is intended to be about 50% greater than at the farthest part of the orbit.
+
+The pair's orbit is intended to be noticeably elliptical. A closest-to-farthest separation ratio of 1:1.5 corresponds to an orbital eccentricity of approximately **0.2** in an ideal Keplerian ellipse. This is a provisional target, not a finalized orbital solution.
+
+Oovbahg may have a **3:2 spin–orbit resonance** with its orbit around the pair's barycentre: three rotations for every two orbits. This is a proposed characteristic, not yet a fully worked-out physical model.
+
+The exact masses, separation, orbital period, and relationship between the pair's orbit and the star remain TBD.
+
+## The divine lightning event
+
+A major supernatural lightning event is associated with the history of Ahrloo and Oovbahg. The event involved an extraordinary transfer of energy: kinetic energy associated with Oovbahg was converted into electrical energy through a divine or magical process.
+
+This energy transfer slowed Oovbahg and was part of the event that brought it into orbit around Ahrloo. The event also involved a change to Oovbahg's trajectory sufficient to place it into a bound orbit, rather than merely reducing its speed. The exact mechanism is not yet defined.
+
+An important principle of the setting is that **the gods cannot create energy from nothing**. Divine acts must draw on an energy source or transform energy that already exists. Their power has limits and consequences; even a divine intervention can have unintended results.
+
+The relationship between this lightning event and the separate account of the gods punishing the Administrator—by placing every electron in the universe inside him and casting him outside time and space—is **not yet established**. They may be connected, but their chronology and causal relationship remain open.
+
+## Ubnihexium-310
+
+**Ubnihexium-310** is a fictional superheavy element associated with the divine lightning event. It was **created accidentally by the extraordinary conditions of the strike**, rather than deliberately sourced or manufactured by the gods.
+
+Deposits formed on both Ahrloo and Oovbahg, especially in areas most strongly affected by the event. Their distribution is uneven:
+
+- **Ahrloo** contains a very large total quantity, but the deposits are comparatively dispersed through its geology. This makes the resource suitable for broad industrial extraction.
+- **Oovbahg** contains exceptionally concentrated deposits, but many are difficult to reach. Its richest deposits are therefore unusually valuable and challenging to access.
+
+Thousands of years after the event, people discover the deposits and develop ways to use the material. Ubnihexium-310 becomes foundational to some of the civilization's most advanced technologies.
+
+The element's real-world scientific analogue is the hypothesized island of stability for superheavy nuclei. Its fictional existence and properties are part of the setting; its actual chemistry, compounds, and detailed physical behaviour are intentionally left undefined for now.
+
+## The mountain in orbit
+
+During the lightning event, a mountain on Oovbahg was struck with such extraordinary force that it was ejected from the planet and became an orbiting body: a large asteroid.
+
+The asteroid is especially significant in mythology. It is not necessarily the gods' home; rather, it is a place from which the gods can observe Ahrloo and Oovbahg with exceptional clarity. It serves as a divine observatory and gathering place, comparable in cultural significance to Mount Olympus in classical mythology.
+
+The asteroid also contains some of the most concentrated known deposits of Ubnihexium-310. Its religious importance and material value are therefore linked.
+
+Its exact size, orbit, visibility from Oovbahg's surface, and present-day ownership or control are TBD.
+
+## Ancient and modern uses of Ubnihexium-310
+
+The material may have had religious uses long before its scientific properties were understood. One proposed tradition involves compounds containing Ubnihexium-310 being used in rituals intended to induce visions or experiences interpreted as communication with the gods. Some traditions may require priests or pilgrims to retrieve material from remote or elevated locations.
+
+These ritual practices, the compounds involved, and their actual effects are **speculative and not yet established canon**.
+
+In the modern era, the same material associated with divine intervention and ancient religious practice becomes a foundation of advanced technology. This creates a connection between the civilization's mythology, archaeological history, resource economy, and technological development.
+
 ## Open questions
 
-Details not yet established should remain **TBD**. This includes the current date's PC value and fully expanded notation, which occurrence of Operation the date refers to, unresolved scripture wording, precise theological disagreements, and any further mechanics of divine roles or the Computations.
+Details not yet established should remain **TBD**. This includes:
+
+- The current date's PC value and fully expanded notation, and which occurrence of Operation it refers to.
+- The exact relationship and chronology between the divine lightning event and the Administrator's punishment.
+- The planets' exact radii, masses, densities, and surface gravities.
+- The binary pair's exact separation, orbital period, and stable orbit around the star.
+- Whether Oovbahg's proposed 3:2 spin–orbit resonance is retained.
+- The precise physical mechanism by which the lightning event changed Oovbahg's orbit.
+- The asteroid's dimensions, orbit, and modern status.
+- The detailed properties and practical uses of Ubnihexium-310.
+- Whether the proposed ancient ritual uses of Ubnihexium-310 become established history.
+- The number, identities, and characteristics of any additional colonized planets.
+- The societies, political structures, economies, and histories of the other worlds.
+- Unresolved scripture wording, precise theological disagreements, and any further mechanics of divine roles or the Computations.
