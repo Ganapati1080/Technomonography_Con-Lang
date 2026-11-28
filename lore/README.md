@@ -107,6 +107,14 @@ The book is intended to parallel a creation narrative, using the language and im
 
 The setting takes place in a single star system. Its civilization has developed interplanetary travel and maintains settlements beyond its homeworld, but **interstellar colonization has not taken place**.
 
+### The system's star
+
+The system orbits a **K-type main-sequence star**, provisionally classified as **K2V**. It is approximately **1.5 billion years old**. This is a young orange-yellow dwarf star; its long potential main-sequence lifetime makes it a suitable host for a system intended to remain habitable over very long timescales. Its youth may also mean greater magnetic activity and a stronger or more variable stellar wind than an older K-type star.
+
+The current working stellar parameters are estimates, not finalized canon: mass approximately **0.82 solar masses**, radius approximately **0.78 solar radii**, luminosity approximately **0.37 solar luminosities**, and effective temperature approximately **5,100 K**. Its composition is predominantly hydrogen and helium, with a smaller proportion of heavier elements. Ahrloo formed with this star and is therefore approximately the same age.
+
+A provisional estimate places Ahrloo near **0.61 AU** from the star, giving an orbital period of approximately **192 Earth days** under the working stellar-mass estimate. The habitable-zone boundaries and Ahrloo's exact orbit remain subject to refinement as the star and planetary parameters are developed.
+
 The intended scale is a small number of inhabited planets: Ahrloo and Oovbahg are the two worlds developed in detail so far, with roughly three to five colonized planets envisioned in total. The final number and the identities of any additional colonies remain open.
 
 ### Ahrloo
@@ -127,6 +135,14 @@ Oovbahg's major civilizational role is as an interplanetary refuelling and logis
 
 Oovbahg is not simply a copy of Ahrloo: its settlements, economy, and infrastructure are strongly shaped by its role in interplanetary transport and industry.
 
+#### Oovbahg's origin and native biosphere
+
+Oovbahg did **not** form alongside Ahrloo. It is a relatively intact **rogue planet** that entered Ahrloo's star system and was captured during the divine lightning event approximately **10 million years ago**. Oovbahg is approximately **500 million years old**, making it substantially younger than Ahrloo and its star. It therefore spent a significant part of its existence outside this system before its capture.
+
+Before arriving, Oovbahg had already developed a simple native biosphere. Its life is relatively basic: small plant-like photosynthetic organisms, fungi-like organisms, and simpler microbial life. There are no known native intelligent life forms. Its biosphere is not necessarily biochemically identical to Ahrloo's, but its broad biological chemistry may be comparable; the exact molecular details remain open.
+
+Oovbahg's native photosynthetic organisms have pigments unlike the familiar green pigments dominant in Earth's plants. The established visual direction is **crimson and magenta vegetation**: its photosynthetic pigments absorb strongly in blue and violet parts of the spectrum and reflect more reddish light. This pigment system is associated with the light environment under which Oovbahg's biosphere originally evolved around a different star. Since its capture, the organisms have been exposed to the orange-yellow light of Ahrloo's K-type star, and the extent of their adaptation to that new spectrum remains an open biological question. Fungi are part of the native biosphere but do not necessarily share the photosynthetic pigments.
+
 ### The Ahrloo–Oovbahg pair
 
 Ahrloo and Oovbahg form a **binary planetary pair**, orbiting their shared centre of mass while that centre of mass travels around the system's star.
@@ -141,7 +157,7 @@ The exact masses, separation, orbital period, and relationship between the pair'
 
 ## The divine lightning event
 
-A major supernatural lightning event is associated with the history of Ahrloo and Oovbahg. The event involved an extraordinary transfer of energy: kinetic energy associated with Oovbahg was converted into electrical energy through a divine or magical process.
+A major supernatural lightning event is associated with the history of Ahrloo and Oovbahg. It occurred approximately **10 million years ago**, when the rogue planet Oovbahg passed through the star system. The event involved an extraordinary transfer of energy: kinetic energy associated with Oovbahg was converted into electrical energy through a divine or magical process.
 
 This energy transfer slowed Oovbahg and was part of the event that brought it into orbit around Ahrloo. The event also involved a change to Oovbahg's trajectory sufficient to place it into a bound orbit, rather than merely reducing its speed. The exact mechanism is not yet defined.
 
@@ -187,6 +203,9 @@ Details not yet established should remain **TBD**. This includes:
 - The current date's PC value and fully expanded notation, and which occurrence of Operation it refers to.
 - The exact relationship and chronology between the divine lightning event and the Administrator's punishment.
 - The planets' exact radii, masses, densities, and surface gravities.
+- The system star's final subtype, age-dependent activity, exact mass, radius, luminosity, composition, and Ahrloo's finalized orbital distance and period.
+- Oovbahg's original star system and the precise conditions under which it became a rogue planet.
+- The exact biochemical relationship between Oovbahg's native life and Ahrloo's biosphere, and how Oovbahg's organisms have adapted to the K-type star's spectrum.
 - The binary pair's exact separation, orbital period, and stable orbit around the star.
 - Whether Oovbahg's proposed 3:2 spin–orbit resonance is retained.
 - The precise physical mechanism by which the lightning event changed Oovbahg's orbit.
