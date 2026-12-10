@@ -46,7 +46,7 @@ The calendar uses a **program counter (PC)** to count phase transitions:
 
 The date format is **PC–ERA–YEAR**. For example, **1–MO–1** means the first year of the first Mid Operation phase, at PC value 1.
 
-The setting's previously stated current date is **5021-O-3**.
+The setting's current date is **5021-O-3**.
 
 The Administrator introduced modern processing to humanity in **15-O-0**.
 
