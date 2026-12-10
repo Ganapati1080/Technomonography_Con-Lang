@@ -52,7 +52,7 @@ The Administrator introduced modern processing to humanity in **15-O-0**.
 
 ## The Administrator and the gods
 
-The Administrator was a human from the **House of Power** who brought modern processing to humanity. The gods regarded processing as divine power, reserved for angels, and opposed humanity's access to it.
+The Administrator was a human from the **House of Power** who brought modern processing to humanity. The gods regarded processing as divine power, reserved for deities and angels, and opposed humanity's access to it.
 
 As punishment, the gods injected every electron in the universe into the Administrator's body and cast him outside time and space.
 
