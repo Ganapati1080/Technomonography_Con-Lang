@@ -97,7 +97,7 @@ When a soul dies, it is brought to MAIN for **sifting**, while its memory is fre
 
 ## The Book of Initialization
 
-The planned creation scripture is called the **Book of Initialization**. (see The Book of Initialization)
+The planned creation scripture is called the **Book of Initialization**. (see The Book of Initialization in lore/The Book of Initialization)
 
 The book is intended to parallel a creation narrative, using the language and imagery of initialization and processing.
 
