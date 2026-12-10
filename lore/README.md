@@ -46,9 +46,9 @@ The calendar uses a **program counter (PC)** to count phase transitions:
 
 The date format is **PC–ERA–YEAR**. For example, **1–O–1** means the first year of the first Operation phase, at PC value 1.
 
-The setting's previously stated current date is **5021 O**. Its corresponding PC value and fully expanded date are **TBD**, including which occurrence of Operation it refers to.
+The setting's previously stated current date is **5021-O-3**.
 
-The Administrator introduced modern processing to humanity in **15 LO**.
+The Administrator introduced modern processing to humanity in **15-O-0**.
 
 ## The Administrator and the gods
 
