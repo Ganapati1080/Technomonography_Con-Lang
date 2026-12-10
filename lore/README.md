@@ -84,7 +84,7 @@ The Computations are only partially available to a soul at any given time. At le
 
 **4^20 / 2 = 549,755,813,888 lives.**
 
-Only one soul is known to have solved the Computations: a physicist who studied them.
+Only one soul is known to have solved the Computations: a physicist who studied them for several reincarnation cycles.
 
 ### Sifting
 
