@@ -44,7 +44,7 @@ The calendar uses a **program counter (PC)** to count phase transitions:
   - 5 = O
 - After phase 5 (O), the next phase is LO, and the PC continues increasing.
 
-The date format is **PC–ERA–YEAR**. For example, **1–O–1** means the first year of the first Operation phase, at PC value 1.
+The date format is **PC–ERA–YEAR**. For example, **1–MO–1** means the first year of the first Mid Operation phase, at PC value 1.
 
 The setting's previously stated current date is **5021-O-3**.
 
